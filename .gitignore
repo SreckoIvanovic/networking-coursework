@@ -1,0 +1,17 @@
+.idea/
+__pycache__/
+*.pyc
+
+cmake-build-*/
+build/
+bin/
+obj/
+*.exe
+*.o
+*.obj
+
+*.zip
+*.log
+
+.DS_Store
+Thumbs.db
